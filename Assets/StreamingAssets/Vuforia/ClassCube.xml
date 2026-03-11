@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+    <Tracking>
+        <ImageTarget name="class-box.Left" size="1.000000 1.000000"/>
+        <ImageTarget name="class-box.Front" size="1.000000 1.000000"/>
+        <ImageTarget name="class-box.Right" size="1.000000 1.000000"/>
+        <ImageTarget name="class-box.Top" size="1.000000 1.000000"/>
+        <ImageTarget name="class-box.Bottom" size="1.000000 1.000000"/>
+        <ImageTarget name="class-box.Back" size="1.000000 1.000000"/>
+        <MultiTarget name="class-box">
+            <Part name="class-box.Left" translation="-0.5 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="class-box.Right" translation="0.5 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="class-box.Front" translation="0 0 0.5" rotation="AD: 1 0 0 0"/>
+            <Part name="class-box.Back" translation="0 0 -0.5" rotation="AD: 0 1 0 180"/>
+            <Part name="class-box.Top" translation="0 0.5 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="class-box.Bottom" translation="0 -0.5 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+    </Tracking>
+</QCARConfig>

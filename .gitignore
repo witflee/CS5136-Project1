@@ -112,3 +112,5 @@ crashlytics-build.properties
 *.tgz
 
 # End of https://www.toptal.com/developers/gitignore/api/unity,macos
+
+Packages/com.ptc.vuforia.engine*
